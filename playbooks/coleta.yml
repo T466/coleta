@@ -1,0 +1,7 @@
+- hosts: localhost
+  gather_facts: false
+
+  tasks:
+    - name: Teste projeto BRA
+      debug:
+        msg: "Projeto BRA funcionando"
